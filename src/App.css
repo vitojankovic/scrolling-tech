@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@theme {
+  --color-primary: #FEFFED;
+  --color-secondary: #111111;
+}
+
+:root {
+  --color-primary: #13082d ;
+  --color-secondary: #FBEBD9;
+}
+
+
+body {
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: var(--color-primary);
+background-image: url("https://www.transparenttextures.com/patterns/snow.png");
+background-attachment: fixed;
+
+
+}
+
+html {
+  scroll-behavior: auto;
+  padding: 0;
+  margin: 0
+}
+
+::-webkit-scrollbar{
+  background: transparent;
+  width: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Ensure smooth rendering */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Fallback styles for loader */
+.loader-fallback {
+  background-color: #f1f1f1 !important;
+  color: #111111 !important;
+}
+
+.loader-fallback .progress-bar {
+  background-color: #111111 !important;
+  height: 4px !important;
+  border-radius: 2px !important;
+}
+
+.loader-fallback .progress-fill {
+  background-color: #111111 !important;
+  height: 100% !important;
+  transition: width 0.3s ease !important;
+}
